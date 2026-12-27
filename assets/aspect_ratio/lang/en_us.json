@@ -1,0 +1,10 @@
+{
+ "aspect_ratio.setting.ratio": "Aspect ratio",
+ "aspect_ratio.ratio.off": "Off",
+ "aspect_ratio.ratio.4_3": "4:3",
+ "aspect_ratio.ratio.5_4": "5:4",
+ "aspect_ratio.ratio.16_10": "16:10",
+ "aspect_ratio.ratio.16_9": "16:9",
+ "aspect_ratio.ratio.21_9": "21:9",
+ "aspect_ratio.ratio.1_1": "1:1"
+}
